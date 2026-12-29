@@ -20,4 +20,4 @@
 # hide the original source file name.
 #-renamesourcefileattribute SourceFile
 
--keep class com.padi.newcompose.** {*;}
+-keep class com.padi.pvzrh_atlas.** {*;}

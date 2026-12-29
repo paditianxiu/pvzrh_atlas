@@ -19,6 +19,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "NewCompose"
+rootProject.name = "pvzrh_atlas"
 include(":app")
  
